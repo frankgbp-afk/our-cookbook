@@ -77,4 +77,5 @@ recipes.push({
   tags: ["queso", "cheese dip", "dip", "snack", "pepper jack", "green chiles"],
   ingredients: ["1 pound deli white American cheese (not Kraft Singles)","1 block pepper jack cheese","1 can evaporated milk","1 small can diced green chiles"],
   instructions: ["Chop the white American cheese into small pieces and shred or chop the pepper jack cheese.","Add both cheeses, the evaporated milk, and the diced green chiles to a slow cooker or a pot.","Heat gently, stirring occasionally, until the cheeses are completely melted and the queso is smooth.","Serve warm and enjoy."]
+  notes: "If the queso is too thick, add a little milk and stir until it reaches your desired consistency."
 });
