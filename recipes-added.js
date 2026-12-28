@@ -63,3 +63,19 @@ recipes.push({
   instructions: ["Combine the flour, yeast, salt, and sugar in a mixing bowl.","Add the water and olive oil and mix until a shaggy dough forms.","Knead until the dough is smooth and cohesive.","Place the dough in a lightly oiled covered container and refrigerate for a cold ferment, up to about 72 hours.","On pizza day, remove the dough from the refrigerator and let it warm and relax before stretching.","Preheat the oven to 475°F.","Stretch the dough to fit the pizza pan, add sauce, cheese, and toppings, and bake until the crust is browned and the pizza is cooked through, about 10–15 minutes."],
   notes: "This is the single-pizza version. The gram measurements are included alongside the cup measurements for repeatability."
 });
+
+recipes.push({
+  id: "frank-famous-queso",
+  name: "Frank’s Famous Queso",
+  category: "Snacks",
+  image: "franks-famous-queso.jpg",
+  author: "Frank",
+  description: "A creamy homemade queso made with deli white American cheese, pepper jack, evaporated milk, and diced green chiles.",
+  prepTime: "5 min",
+  cookTime: "Varies",
+  totalTime: "Varies",
+  servings: "Varies",
+  tags: ["queso", "cheese dip", "dip", "snack", "pepper jack", "green chiles"],
+  ingredients: ["1 pound deli white American cheese (not Kraft Singles)","1 block pepper jack cheese","1 can evaporated milk","1 small can diced green chiles"],
+  instructions: ["Chop the white American cheese into small pieces and shred or chop the pepper jack cheese.","Add both cheeses, the evaporated milk, and the diced green chiles to a slow cooker or a pot.","Heat gently, stirring occasionally, until the cheeses are completely melted and the queso is smooth.","Serve warm and enjoy."]
+});
