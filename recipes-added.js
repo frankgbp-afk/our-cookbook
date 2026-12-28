@@ -68,7 +68,6 @@ recipes.push({
   id: "frank-famous-queso",
   name: "Frank’s Famous Queso",
   category: "Snacks",
-  image: "franks-famous-queso.jpg",
   author: "Frank",
   description: "A creamy homemade queso made with deli white American cheese, pepper jack, evaporated milk, and diced green chiles.",
   prepTime: "5 min",
